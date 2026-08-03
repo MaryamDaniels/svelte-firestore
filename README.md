@@ -1,0 +1,2 @@
+# svelte-firestore
+firestore utils
